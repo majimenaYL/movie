@@ -204,6 +204,26 @@ Indexes are created on frequently queried fields to improve search and filtering
   - explanation-oriented visual analytics
 
 ---
+## Environment Requirements
+
+- Python 3.7 or higher
+- MySQL 8.0
+- Node.js (for front-end)
+- npm
+- Recommended: PyCharm and Navicat
+
+---
+
+## Getting Started
+
+### 1. Database Setup
+
+1. Install **MySQL 8.0**
+2. Create a new database named:
+
+   ```sql
+   flask_douban_comment
+
 
 ## License
 
