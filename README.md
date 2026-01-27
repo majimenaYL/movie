@@ -204,25 +204,28 @@ Indexes are created on frequently queried fields to improve search and filtering
   - explanation-oriented visual analytics
 
 ---
-## Environment Requirements
+## Running Instructions
 
-- Python 3.7 or higher
-- MySQL 8.0
-- Node.js (for front-end)
-- npm
-- Recommended: PyCharm and Navicat
+Environment: Python 3.7+, MySQL 8.0, Node.js, npm. Recommended tools: PyCharm and Navicat.
 
----
+Install MySQL 8.0, create a database named `flask_douban_comment`, and import `flask_douban_comment.sql` using Navicat.  
+Default MySQL configuration: host `localhost`, port `3306`, username `root`, password `123456`.  
+If your configuration is different, update the backend database settings accordingly.
 
-## Getting Started
+Open the entire project folder in PyCharm, configure the local Python interpreter (virtual environment recommended), then run the following commands:
 
-### 1. Database Setup
+```bash
+# backend
+python -m pip install --upgrade pip
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip uninstall pyOpenSSL
+pip install pyOpenSSL
+python app.py
 
-1. Install **MySQL 8.0**
-2. Create a new database named:
-
-   ```sql
-   flask_douban_comment
+# frontend
+cd vue
+npm install
+npm run serve
 
 
 ## License
